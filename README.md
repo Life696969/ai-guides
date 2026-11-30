@@ -6,7 +6,7 @@ Ye repo un sab guides ka compilation hai jo maine ab tak banaye hain — sab fre
 **Kaise use karo:** neeche list mein se guide kholo (PDF GitHub pe seedha render hota hai).
 Gumroad link bhi hai agar tum wahan se lena chaho (₹0+, pay what you want).
 
-> Instagram pe "Claude" DM karne pe yahi link milta hai. Day 88 wale reel pe "quality" DM karne pe guide 19 milta hai. Day 113 wale reel pe "scale" DM karne pe guide 20 milta hai. Day 152 wale reel pe "LEAK" DM karne pe guide 23 milta hai. Day 156 wale reel pe "TEST" DM karne pe guide 24 milta hai.
+> Instagram pe "Claude" DM karne pe yahi link milta hai. Day 88 wale reel pe "quality" DM karne pe guide 19 milta hai. Day 113 wale reel pe "scale" DM karne pe guide 20 milta hai. Day 152 wale reel pe "LEAK" DM karne pe guide 23 milta hai. Day 156 wale reel pe "TEST" DM karne pe guide 24 milta hai. Day 159 wale reel pe "CHECK" DM karne pe guide 25 milta hai.
 
 ## Guides
 
@@ -36,9 +36,11 @@ Gumroad link bhi hai agar tum wahan se lena chaho (₹0+, pay what you want).
 | 22 | **Tell Your AI Exactly What's Wrong** | Kisi bhi bug, glitch ya "kuch off lag raha hai" ko aise describe karo ki AI pehli baar mein sahi cheez fix kare: 6-line precise problem report, feel-words translator, har tool (ChatGPT, Claude, Gemini, Claude Code, Codex, Copilot) ko recording/screenshot kaise do, templates. 16 agent tests ke saath. English (Day 143 reel ka guide) | [PDF](guides/22-tell-your-ai-exactly-whats-wrong/Tell_Your_AI_Exactly_Whats_Wrong.pdf) | — |
 | 23 | **The Leak Test** | Site ya app public karne se pehle check karo ki koi tumhari API keys, code ya users ka data na dekh sake, aur tumhare paise pe tumhari API na chala sake: 3 browser checks, AI se banaye apps ke baaki bade leaks (git history, VITE_/NEXT_PUBLIC_, Supabase RLS, Firebase rules, open admin routes), leak mile to pehle 10 minute, aur ek prompt jo Claude Code/Codex/Cursor se poora check karwata hai. Planted-leak test site pe test kiya. English (Day 152 reel ka guide) | [PDF](guides/23-the-leak-test/The_Leak_Test.pdf) · [prompt (TXT)](guides/23-the-leak-test/prompts.txt) | — |
 | 24 | **The Weakest Assumption Test** | 12 chhote pages: ek line jo ChatGPT/Claude ko tumhare idea ke baare mein sach bolne pe majboor karti hai, kaise use karo, pass line kaise set karo, sabse sasta test kaise chuno, logon se sach kaise nikalwao, aur results wapas AI ko kaise do. Tested: Claude 7 → 3, ChatGPT 8 → 6. English (Day 156 reel ka guide) | [PDF](guides/24-weakest-assumption-test/Weakest_Assumption_Test.pdf) | — |
+| 25 | **The Clear Target Checklist** | 13 chhote pages: 6 boxes (Goal, For who, Done means, Rules, Example, Ask me first) jo AI se poochne se pehle bharo, taaki ChatGPT/Claude wahi de jo tumne socha tha. Har box ka vague vs clear example, copy-paste template. Tested: plain ask 0/3 captions sahi, 6 boxes ke saath 8/9. English (Day 159 reel ka guide) | [PDF](guides/25-clear-target-checklist/Clear_Target_Checklist.pdf) | — |
 
 ## Kahan se shuru karun?
 
+* AI se wahi jawab chahiye jo tumne socha tha → **25 The Clear Target Checklist**
 * Bilkul beginner ho → **16 Prompting Roadmap** → **07 AI Tool Map** → **02 50 Free AI Tools**
 * Claude Code / Codex chalana hai → **11 Coding Agents** → **04 25 Skills** → **09 AI Rule Files** → **19 Second Agent Check** → **20 Solid, Scalable Software**
 * Apna game banana hai → **21 Make Your Own Game with AI** → **19 Second Agent Check**
